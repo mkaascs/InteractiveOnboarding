@@ -12,6 +12,7 @@ import (
 	"github.com/ClickHouse/clickhouse-go/v2/lib/driver"
 	"github.com/M2IE/Interactive-onboarding/pkg/database"
 	"github.com/M2IE/Interactive-onboarding/services/widget/internal/domain"
+	"github.com/M2IE/Interactive-onboarding/services/widget/queries"
 	"github.com/M2IE/Interactive-onboarding/tests/dbScenario"
 	"github.com/google/uuid"
 )
@@ -46,11 +47,9 @@ func TestMain(m *testing.M) {
 	os.Exit(code)
 }
 
-// EventClickHouseRepository
-
 func TestEvent_Insert_And_ExistsByKey(t *testing.T) {
 	ctx := context.Background()
-	repo := NewEventClickHouseRepository(testCH)
+	repo := NewEventClickHouseRepository(testCH, queries.New())
 
 	scID := uuid.New()
 	key := "evt-" + uuid.New().String()
@@ -86,7 +85,7 @@ func TestEvent_Insert_And_ExistsByKey(t *testing.T) {
 
 func TestEvent_ExistsScenarioCompleted(t *testing.T) {
 	ctx := context.Background()
-	repo := NewEventClickHouseRepository(testCH)
+	repo := NewEventClickHouseRepository(testCH, queries.New())
 
 	scID := uuid.New()
 	sessionID := "sess-" + uuid.New().String()

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d0cb1f2a-8c51-44cf-a987-b3bb1642cae7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/services/widget/queries/clickhouse/db.go" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/widget/queries/query.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/widget/internal/infrastructure/infrastructure.go" beforeDir="false" afterPath="$PROJECT_DIR$/services/widget/internal/infrastructure/infrastructure.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/widget/internal/infrastructure/repository/event_clickhouse.go" beforeDir="false" afterPath="$PROJECT_DIR$/services/widget/internal/infrastructure/repository/event_clickhouse.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/widget/internal/infrastructure/repository/repository_integration_test.go" beforeDir="false" afterPath="$PROJECT_DIR$/services/widget/internal/infrastructure/repository/repository_integration_test.go" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/services/widget/queries/clickhouse/queries.go" beforeDir="false" afterPath="$PROJECT_DIR$/services/widget/queries/clickhouse/queries.go" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="GOROOT" url="file://$USER_HOME$/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.26.5.darwin-arm64" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3Hmk3OT38lNMERcMEN3OVciIqkA" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "git-widget-placeholder": "main",
+    "go.import.settings.migrated": "true",
+    "last_opened_file_path": "/Users/makaasz/Прога/Go/проекты/my-interactive-onboarding/services/widget/internal/infrastructure/repository",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/Users/makaasz/Прога/Go/проекты/my-interactive-onboarding/main.go"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/services/widget/internal/infrastructure/repository" />
+      <recent name="$PROJECT_DIR$/services/widget/queries" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/services" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-5df93f7ad4aa-df9ad98b711f-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-242.26775.26" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-GO-242.26775.26" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VgoProject">
+    <settings-migrated>true</settings-migrated>
+  </component>
+</project>
